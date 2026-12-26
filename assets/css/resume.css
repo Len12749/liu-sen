@@ -231,6 +231,10 @@ article h3 {
   font-size: var(--title);
   margin-bottom: 6px;
 }
+article .subject, .subject i {
+  color: inherit;
+  font: inherit;
+}
 article p {
   font-size: var(--body);
   line-height: var(--leading);
@@ -316,58 +320,125 @@ article a {
   }
 }
 @media screen and (max-width: 650px) {
-  .sheet {
-    padding: 18px;
+  :root {
+    --body: 15px;
+    --detail: 14px;
+    --leading: 1.75;
+    --gutter: clamp(16px, 5vw, 28px);
   }
-  section,
-  div > div,
-  .award {
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #fbfaf6;
+    border-bottom: 1px solid var(--line);
+    padding: 8px var(--gutter);
+  }
+  nav a {
+    padding: 8px 16px;
+    border-radius: 6px;
+  }
+  .sheet {
+    padding: 22px var(--gutter);
+    margin-bottom: 0;
+    gap: 20px;
+  }
+  aside, footer {
+    display: none;
+  }
+  section {
     display: block;
   }
   section h2 {
     width: auto;
-    display: flex;
+    font-size: 19px;
   }
-  h4 {
-    font-size: clamp(24px, 8.2vw, 35px);
+  section > div > div {
+    display: block;
+    padding: 10px 0;
   }
-  .award em {
-    font-size: 25px;
-    margin-right: 10px;
+  section > div > div:first-child {
+    padding-top: 0;
   }
-  .award span {
-    display: inline-block;
-    width: 78%;
+  section > div > div:last-child {
+    padding-bottom: 0;
   }
-  article {
+  section strong, .copy h3 span:not(.subject) {
     display: block;
   }
-  article svg {
-    float: left;
-    width: 75px;
-    margin: 0 14px 6px 0;
+  section strong + span, time {
+    color: var(--muted);
   }
-  aside,
-  footer,
-  nav {
-    font-size: 11px;
-    letter-spacing: 0.02em;
+  section .copy {
+    display: contents;
   }
-  article h3 {
-    font-size: 16px;
-    text-wrap: pretty;
+  section > div > div:has(time) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    row-gap: 4px;
+  }
+  section h3 {
+    grid-column: 1/-1;
+    text-wrap: wrap;
   }
   address {
-    justify-content: flex-start;
-    column-gap: 18px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 20px;
+  }
+  address a + a, address span {
+    grid-column: 1/-1;
   }
   .award {
     display: grid;
     grid-template-columns: auto 1fr;
-    gap: 8px;
+    gap: 12px 16px;
+    align-items: center;
   }
-  .award span {
-    width: auto;
+  .award em {
+    font-size: 25px;
+  }
+  h4 {
+    font-size: clamp(24px, 8.2vw, 35px);
+  }
+  article {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    align-items: center;
+    gap: 10px 12px;
+    padding-top: 20px;
+  }
+  article .copy {
+    display: contents;
+  }
+  article svg {
+    width: 100%;
+  }
+  article h3 {
+    font-size: 17px;
+    margin: 0;
+  }
+  article small, .subject i {
+    display: none;
+  }
+  article .subject {
+    display: block;
+    font: var(--medium) 14px/1.5 var(--sans);
+    color: var(--blue);
+    margin-top: 2px;
+  }
+  article p {
+    grid-column: 1/-1;
+    margin: 0;
+    text-align: left;
+  }
+  article p:has(a) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+  article a {
+    margin: 0;
   }
 }
 header {
@@ -469,7 +540,7 @@ h1 strong::after {
 @media screen and (max-width: 520px) {
   h1 {
     grid-template-columns: 1fr;
-    font-size: 44px;
+    font-size: clamp(44px, 13vw, 60px);
     justify-items: center;
     min-width: 42%;
   }
@@ -485,6 +556,6 @@ h1 strong::after {
     margin-top: 9px;
   }
   .robot {
-    width: 54%;
+    width: 50%;
   }
 }
