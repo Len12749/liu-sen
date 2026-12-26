@@ -1,221 +1,367 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>刘森 · AI 应用工程师｜个人简历</title>
-<meta name="robots" content="noindex,nofollow">
-<style>
-@font-face{font-family:Signature;src:url("assets/name.ttf") format("truetype");font-display:swap}
-*{box-sizing:border-box;margin:0}
-:root{--blue:#233df0;--line:#c9cbd1;--sans:"Avenir Next","Helvetica Neue","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
-  --display:42px;--title:17px;--body:14px;--detail:13px;--caption:12px;
-  --medium:500;--heading:600;--muted:#515565;--leading:1.65;}
-body{background:#dedfe3;color:#14151b;font:400 var(--body)/var(--leading) var(--sans);font-kerning:normal;font-synthesis:none}
-main,nav{width:min(100%,810px);margin:auto}
-nav,aside,footer,h2,header,article,section,address,div{display:flex;align-items:center;justify-content:space-between}
-nav{padding:18px 0}nav a{background:var(--blue);color:white;border:0;padding:11px 20px;font:inherit;cursor:pointer}nav a:hover{background:black;text-decoration:none}nav a{min-height:44px;display:flex;align-items:center;font-size:14px}
-.sheet{background:#fbfaf6;margin-bottom:28px;padding:32px 44px;min-height:1120px;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:16px}
-aside,footer,small,nav{font:var(--heading) var(--caption)/1.4 var(--sans);letter-spacing:.07em;font-variant-numeric:tabular-nums}
-aside{border-bottom:2px solid;padding-bottom:10px}
-footer{border-top:1px solid;padding-top:10px}
-b,small,a,em{color:var(--blue)}a{text-decoration:none}a:hover{text-decoration:underline}
-address{font-style:normal;flex-wrap:wrap;gap:6px 14px;border-block:1px solid;padding:11px 0;font-size:var(--detail)}
-h2{font-size:var(--title);line-height:1.4;margin-bottom:8px}
-p{color:#30323b;text-wrap:wrap;text-align:justify;text-align-last:left}
-section{align-items:start;gap:18px}
-section h2{width:100px;letter-spacing:.04em;flex:none;display:block}
-article svg text{font:var(--heading) var(--title) var(--sans);fill:var(--blue);stroke:none}
-section>div{display:block;flex:1}
-section>div>div{border-top:1px solid var(--line);padding:5px 0}
-div>div:first-child{border:0}
-section span,.award span{font-size:var(--detail)}
-address,time,.award em{font-variant-numeric:tabular-nums}
-h2,h3,strong,b,article a{font-weight:var(--heading)}
-h3{font-size:15px;line-height:1.45;text-wrap:balance}
-h3 span{font-weight:400;color:var(--muted)}
-article small{font-size:15px;letter-spacing:.025em}
-time{white-space:nowrap;font-size:var(--detail);font-weight:var(--medium);color:var(--muted)}
-.copy{display:block}
-.award{background:var(--blue);color:white;padding:15px 20px;gap:14px}
-.award em{color:white;font:var(--heading) 30px/1 var(--sans);letter-spacing:-.03em}
-.award span{flex:1}
-h4{font:var(--medium) var(--display)/1.12 var(--sans);letter-spacing:-.035em}
-h4 span{font:inherit;color:var(--blue)}
-article{gap:20px;border-top:1px solid var(--line);padding-top:14px;align-items:start}
-h4+article{border-color:currentColor}
-article svg{width:104px;flex:none}
-article .copy{flex:1}
-article h3{font-size:var(--title);margin-bottom:6px}
-article p{font-size:var(--body);line-height:var(--leading);margin-top:4px}
-article p:has(a){text-align:left}
-article a{margin-right:16px;font-size:var(--detail)}
-@page{size:A4;margin:0}
-@media print{
-body{print-color-adjust:exact;-webkit-print-color-adjust:exact;background:white}
-nav{display:none}
-.sheet{margin:0;min-height:0;padding:12px 22px;gap:12px}
-.sheet+.sheet{page-break-before:always;break-before:page}
-@supports (-webkit-app-region:drag){
-.sheet{min-height:295mm;padding:28px 38px;gap:10px}
-}
-@supports not (-webkit-app-region:drag){
-header .robot{width:32%}
-header h1{font-size:62px}
-ol.highlights{padding-top:9px;gap:12px}
-ol.highlights strong{font-size:14px}
-article{padding-top:9px;gap:14px}
-article svg{width:92px}
-article p{line-height:1.45}
-section>div>div{padding:3px 0}
-.award{padding:9px 16px}
-}
-}
-@media screen and (max-width:810px){
-nav{padding:12px}.sheet{padding:24px;min-height:0;gap:24px}
-}
-@media screen and (max-width:650px){
-.sheet{padding:18px}section,div>div,.award{display:block}
-section h2{width:auto;display:flex}h4{font-size:35px}
-.award em{font-size:25px;margin-right:10px}.award span{display:inline-block;width:78%}
-article{display:block}article svg{float:left;width:75px;margin:0 14px 6px 0}
-aside,footer,nav{font-size:11px;letter-spacing:.02em}
-article h3{font-size:16px;text-wrap:pretty}
-address{justify-content:flex-start;column-gap:18px}
-.award{display:grid;grid-template-columns:auto 1fr;gap:8px}
-.award span{width:auto}
-}
-header{gap:12px}
-h1{display:grid;grid-template-columns:max-content max-content;align-items:center;column-gap:22px;font:400 74px/1.15 var(--sans);letter-spacing:.01em}
-h1 .signature{font-family:Signature,"Ma Shan Zheng","Kaiti SC",var(--sans);font-size:1.08em;line-height:1;letter-spacing:.01em}
-h1 .latin{color:var(--blue);white-space:nowrap;font:var(--medium) 29px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.12em;padding-top:.3em}
-h1 strong{grid-column:1/-1;display:flex;align-items:center;gap:14px;font:var(--medium) 18px/1.4 var(--sans);letter-spacing:.14em;margin-top:12px;white-space:nowrap}
-h1 strong::before,h1 strong::after{content:"";flex:1;height:1px;background:#a6afca}
-.robot{width:36%;display:block}
-.highlights{display:grid;grid-template-columns:1fr 1fr 1.48fr;list-style:none;padding:16px 0 0;border-top:1px solid;gap:18px}
-.highlights li+li{padding-left:16px;border-left:1px solid var(--line)}
-.highlights .number{display:block;color:var(--blue);font:var(--medium) 20px/1.15 var(--sans);font-variant-numeric:tabular-nums;margin-bottom:6px}
-.highlights strong{font-size:16px}
-@media screen and (max-width:720px){
-h1{font-size:50px;column-gap:14px}h1 .latin{font-size:22px}h1 strong{font-size:15px;gap:10px;margin-top:12px}
-.highlights{grid-template-columns:1fr;gap:12px}
-.highlights li,.highlights li+li{position:relative;padding-left:40px;border:0}
-.highlights .number{position:absolute;left:0}
-}
-@media screen and (max-width:520px){
-h1{grid-template-columns:1fr;font-size:44px;justify-items:center;min-width:42%}
-h1 .latin{font-size:16px;letter-spacing:.16em}h1 strong{width:100%;font-size:13px;letter-spacing:.04em;gap:5px;margin-top:9px}
-.robot{width:54%}
-}
-</style>
-<nav>刘森 / 个人简历<a id="downloadPDF" href="./刘森-AI应用工程师.pdf" download="刘森-AI应用工程师.pdf">下载 PDF ↓</a></nav>
-<main><div class="sheet">
-<aside><b>LS ✳</b> AI 应用工程师 <span>01 / 02</span></aside>
-<header><h1><span class="signature">刘森</span><span class="latin">Liu Sen</span><strong>AI 应用工程师</strong></h1>
-<svg class="robot" viewBox="0 0 320 218" role="img" aria-label="银白色机器人侧身面向姓名，佩戴蓝色光学面罩">
-<defs>
-<linearGradient id="ceramic" x2=".85" y2=".65">
-<stop stop-color="#b9c5e2"/><stop offset=".27" stop-color="white"/><stop offset=".55" stop-color="#e8edf9"/><stop offset=".87" stop-color="#a4b3cf"/><stop offset="1" stop-color="#65749f"/>
-</linearGradient>
-<linearGradient id="visor" x2=".25" y2="1">
-<stop stop-color="#384675"/><stop offset=".42" stop-color="#070c23"/><stop offset="1" stop-color="#101e55"/>
-</linearGradient>
-<linearGradient id="cobalt" x2=".9" y2=".5"><stop stop-color="#789bff"/><stop offset=".43" stop-color="#2547ff"/><stop offset="1" stop-color="#101e90"/></linearGradient>
-<clipPath id="portrait"><path d="M0 0H320V214H0Z"/></clipPath>
-</defs>
-<g clip-path="url(#portrait)">
-<circle cx="175" cy="115" r="98" fill="#243ef0"/>
-<g fill="none" stroke="#243ef0"><path d="M51 57h14m-7 -7v14M274 170h14m-7 -7v14"/><circle cx="175" cy="115" r="106" stroke-dasharray="1 6"/></g>
-<path d="M132 135L126 184L91 214H266L205 174L199 110Z" fill="url(#visor)"/>
-<path d="M156 144L149 183L194 197L181 148" fill="#7486b0"/>
-<path d="M194 141L209 177L177 165Z" fill="url(#ceramic)"/>
-<path d="M126 172Q145 193 215 171L249 191L250 222H67L86 194Z" fill="url(#ceramic)" stroke="#7e91b3"/>
-<path d="M110 182Q135 206 207 188L195 196Q129 212 103 188Z" fill="#14214c"/>
-<path d="M181 216Q201 175 239 180Q274 181 297 217" fill="url(#ceramic)" stroke="#667ba4"/>
-<path d="M200 214Q223 183 258 193" stroke="white" stroke-width="3" fill="none"/>
-<g transform="rotate(-6 155 100)">
-<path d="M79 83Q84 28 153 23Q229 18 244 75L237 119L199 145L117 161L90 130Z" fill="url(#ceramic)" stroke="#546894"/>
-<path d="M92 58Q136 11 203 39" fill="none" stroke="white" stroke-width="3"/>
-<path d="M193 33L175 55L177 76M230 56L205 57" stroke="#7889ac" fill="none"/>
-<path d="M78 71Q101 62 173 71Q201 76 190 106L166 132L97 132Q70 126 68 105Q65 83 78 71" fill="url(#visor)" stroke="#677ba6" stroke-width="2"/>
-<path d="M76 80Q109 68 162 80" fill="none" stroke="#a6bdff" stroke-opacity=".6"/>
-<path d="M82 99H151" stroke="#214eff" stroke-width="10" stroke-linecap="round"/>
-<path d="M82 99H151" stroke="#86efff" stroke-width="4" stroke-linecap="round"/>
-<path d="M86 99H112" stroke="white" stroke-width="2"/>
-<path d="M88 126L139 130L177 107L196 130L154 158L116 162L100 154Z" fill="url(#ceramic)" stroke="#667aa3"/>
-<path d="M105 139L129 141M109 145L126 146" stroke="#283762" stroke-width="2"/>
-<path d="M161 147L188 129" stroke="#213fed" stroke-width="4"/>
-<circle cx="207" cy="97" r="38" fill="#162148"/>
-<circle cx="210" cy="96" r="34" fill="url(#ceramic)"/>
-<circle cx="210" cy="96" r="27" fill="url(#cobalt)"/>
-<circle cx="210" cy="96" r="20" fill="none" stroke="#8eacff"/>
-<text x="210" y="100" font-size="11" font-weight="600" text-anchor="middle" fill="white">LS</text>
-</g></g></svg></header>
-<ol class="highlights">
-<li><span class="number" aria-hidden="true">01</span><strong>北京 AI 创业经历</strong></li>
-<li><span class="number" aria-hidden="true">02</span><strong>央企项目交付</strong></li>
-<li><span class="number" aria-hidden="true">03</span><strong>Agent 开发 · 数学建模与机器学习</strong></li>
-</ol>
-<address>男 · 2005 年生 <a href="tel:18554032976">185 5403 2976</a><a href="mailto:liusen96096@gmail.com">liusen96096@gmail.com</a><span>烟台大学　数学与应用数学 · 本科</span></address>
-<section><h2>个人简介</h2>
-<div>
-<p>专注于 Agent 和文档处理应用的全栈开发。在北京创业团队主导 OCR 微调与评测数据集建设，开发标注工具。在校参与多视图聚类算法设计与对比实验。在氪金兽独立开发氪金小助理与工作台，帮助测试人员排查线上问题。</p>
-
-</div></section>
-<section><h2>工作经历</h2><div>
-<div><div class="copy"><h3>北京智通明识科技有限公司 / KomoAI LLC <span>（同一团队 · 创业）</span></h3><span>AI 应用工程师</span></div><time>2025/08 – 至今</time></div>
-<div><div class="copy"><h3>氪金兽（聊城）网络科技有限公司</h3><span>AI 全栈工程师</span></div><time>2026/10 – 2027/07</time></div>
-<div><div class="copy"><h3>好护在家（北京）科技有限公司 <span>（兼职）</span></h3><span>小程序缺陷修复</span></div><time>2026/02 – 2026/03</time></div>
-</div></section><section><h2>专业技能</h2><div>
-<div><strong>AI 应用</strong><span>RAG / Agent / Harness / Skill / MCP</span></div>
-<div><strong>模型与数据</strong><span>OCR · 模型微调 · 机器学习 / 深度学习 · 数学建模</span></div>
-<div><strong>全栈开发</strong><span>TypeScript / React / Vite / Next.js · Python / Java / FastAPI</span></div>
-<div><strong>数据与接口</strong><span>PostgreSQL / MySQL / SQLite · RESTful API / OpenAPI / OAuth</span></div>
-<div><strong>工程部署</strong><span>Git / Docker / Linux / macOS · HTTPS / SSL</span></div>
-<div><strong>AI 编程工具</strong><span>Claude Code / Codex / Grok CLI / DeepSeek Harness</span></div>
-</div></section>
-<div class="award"><em>×2</em><span>全国大学生数学建模竞赛<br>省级奖项</span><em>×1</em><span>美国大学生数学建模竞赛<br>H 奖</span></div>
-<footer>LIU SEN <b>个人简历</b></footer></div>
-<div class="sheet"><aside><b>LS ✳</b> AI 应用工程师 <span>02 / 02</span></aside>
-<h4>项目<span>经历</span></h4>
-<article>
-<svg viewBox="0 0 100 100" aria-hidden="true" style="background:#e7eaff" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><path fill="white" d="M26 16H62L75 29V84H26Z"/><path d="M62 16V29H75M34 34H52M34 66H66M34 73H55"/><path fill="#d6dcff" d="M19 40H81V60H19Z"/><text x="31" y="56">OCR</text><path d="M12 50H19M81 50H88"/></svg>
-<div class="copy">
-<h3><small>01　</small>Zpdf / KolmoPDF · AI 文档解析与处理平台</h3>
-<p>平台通过 OCR 提取扫描件和复杂 PDF 中的文字与版面信息，支持保留排版的翻译和格式转换，已在国内外上线运营。</p>
-<p><b>我的工作　</b>负责 Web 端全栈开发与部署，开发 OCR 程序。主导微调与评测数据集的构建，统筹标注进度，并为标注人员开发网页工具，提高标注效率。</p>
-<p><a href="https://zhiyipdf.com">zhiyipdf.com ↗</a><a href="https://kolmopdf.com">kolmopdf.com ↗</a></p></div></article>
-<article>
-<svg viewBox="0 0 100 100" aria-hidden="true" style="background:#e7eaff" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="12" y="20" width="73" height="56" rx="4" fill="white"/><path d="M12 32H85M18 26H22M27 26H31M20 53H29L34 44L41 63L47 51H54"/><circle cx="67" cy="60" r="16" fill="#e7eaff"/><path stroke-width="5" d="M79 72L90 83"/><path d="M67 51V62M67 67v1"/></svg>
-<div class="copy">
-<h3><small>02　</small>氪金小助理与工作台 · 线上问题排查与告警跟进</h3>
-<p>测试人员转交用户反馈后，小助理会查阅相关代码，结合该用户事发时段的线上日志还原操作过程，判断是否存在程序缺陷，并在原因明确时给出解决建议。小助理也支持业务知识检索。</p>
-<p><b>我的工作　</b>独立开发小助理和工作台。工作台调用小助理巡检线上日志，触发告警后记录问题、跟踪处理进度，并将告警同步至阿里云云效。</p>
-</div></article>
-<article>
-<svg viewBox="0 0 100 100" aria-hidden="true" style="background:#e7eaff" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><path fill="white" d="M12 16H57V68H12Z"/><text x="19" y="38">文</text><path d="M20 45H36M20 52H36M20 59H30"/><path fill="white" d="M43 32H88V84H43Z"/><text x="51" y="54">A</text><path d="M51 61H79M51 68H79M51 75H66M64 16Q77 16 77 26L72 21M77 26L82 21"/></svg>
-<div class="copy">
-<h3><small>03　</small>华润集团 · PDF 保留排版翻译服务</h3>
-<p>为企业内部多语种文档提供翻译服务，在替换译文的同时保留原文的图表位置、分栏和<span style="white-space:nowrap">段落布局。</span></p>
-<p><b>我的工作　</b>参与服务端功能开发与部署，对接华润指定的技术团队，完成接口联调，协助系统集成与交付。</p>
-</div></article>
-<article>
-<svg viewBox="0 0 100 100" aria-hidden="true" style="background:#e7eaff" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><path fill="white" d="M12 31L37 22L63 31L88 22V72L63 81L37 72L12 81Z"/><path opacity=".4" d="M37 22V72M63 31V81"/><path stroke-dasharray="4 4" d="M24 66Q33 41 46 56T70 48"/><circle cx="24" cy="66" r="4"/><path fill="var(--blue)" d="M70 49Q45 18 70 15Q95 18 70 49"/><circle cx="70" cy="28" r="5" fill="white"/></svg>
-<div class="copy">
-<h3><small>04　</small>某政府部门 · 文物知识库与巡检地图</h3>
-<p>文物管理人员可查询文物档案和政策法规，通过问答检索相关资料，并在地图上查看文物点位、规划巡检路线。</p>
-<p><b>我的工作　</b>负责 Web 页面开发与 Agent 搭建，接入文物知识库和高德地图，实现点位展示与巡检路线交互。</p>
-</div></article>
-<article>
-<svg viewBox="0 0 100 100" aria-hidden="true" style="background:#e7eaff" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><path fill="white" d="M18 49L56 34L84 52V72L45 87L18 69Z"/><path d="M18 60L45 78L84 63M45 78V87"/><path fill="#cbd3ff" d="M18 34L56 19L84 37L45 52Z"/><path d="M30 34L56 24M37 38L63 28M44 42L70 32"/><path stroke-dasharray="3 4" d="M18 35V50M45 53V71M84 38V54"/></svg>
-<div class="copy">
-<h3><small>05　</small>北京香山博物馆 · 古籍与报刊双层 PDF 客户端</h3>
-<p>将古籍和历史报刊扫描件制成双层 PDF。读者看到的是原始页面，也可以直接检索、选中和复制图中的文字。</p>
-<p><b>我的工作　</b>主要负责客户端开发，将已有 OCR 能力封装为桌面应用，按识别坐标将文字层与扫描图像对齐，生成并导出双层 PDF。</p>
-</div></article>
-<article>
-<svg viewBox="0 0 100 100" aria-hidden="true" style="background:#e7eaff" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M16 32l22 -10 6 24Z"/><circle cx="16" cy="32" r="5" fill="white"/><circle cx="38" cy="22" r="5" fill="white"/><circle cx="44" cy="46" r="5" fill="white"/><path d="M53 63l22 -10 6 24Z"/><circle cx="53" cy="63" r="5" fill="var(--blue)"/><circle cx="75" cy="53" r="5" fill="var(--blue)"/><circle cx="81" cy="77" r="5" fill="var(--blue)"/><path d="M44 46L53 63M38 22L75 53" stroke-dasharray="4 4"/></svg>
-<div class="copy">
-<h3><small>06　</small>校内在研 · 基于图关系动态表征的多视图聚类算法</h3>
-<p>多视图聚类中，初始数据的噪声可能使样本之间形成错误关联。研究如何在训练过程中随样本表示的变化动态更新图结构，降低初始噪声对聚类结果的影响。</p>
-<p><b>我的工作　</b>参与算法设计与对比实验，指导团队成员掌握机器学习基础，并学会用 AI 工具<span style="white-space:nowrap">辅助开发。</span></p>
-</div></article>
-<footer>LIU SEN <b>项目与研究</b></footer></div></main>
-<script src="assets/download.js"></script>
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>刘森 · AI 应用工程师｜个人简历</title>
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="stylesheet" href="assets/css/resume.css" />
+  </head>
+  <body>
+    <nav>
+      刘森 / 个人简历
+      <a id="downloadPDF" href="./刘森-AI应用工程师.pdf" download="刘森-AI应用工程师.pdf">下载 PDF ↓</a>
+    </nav>
+    <main>
+      <div class="sheet">
+        <aside><b>LS ✳</b> AI 应用工程师 <span>01 / 02</span></aside>
+        <header>
+          <h1>
+            <span class="signature">刘森</span>
+            <span class="latin">Liu Sen</span>
+            <strong>AI 应用工程师</strong>
+          </h1>
+          <svg
+            class="robot"
+            viewBox="0 0 320 218"
+            role="img"
+            aria-label="银白色机器人侧身面向姓名，佩戴蓝色光学面罩"
+          >
+            <defs>
+              <linearGradient id="ceramic" x2=".85" y2=".65">
+                <stop stop-color="#b9c5e2" />
+                <stop offset=".27" stop-color="white" />
+                <stop offset=".55" stop-color="#e8edf9" />
+                <stop offset=".87" stop-color="#a4b3cf" />
+                <stop offset="1" stop-color="#65749f" />
+              </linearGradient>
+              <linearGradient id="visor" x2=".25" y2="1">
+                <stop stop-color="#384675" />
+                <stop offset=".42" stop-color="#070c23" />
+                <stop offset="1" stop-color="#101e55" />
+              </linearGradient>
+              <linearGradient id="cobalt" x2=".9" y2=".5">
+                <stop stop-color="#789bff" />
+                <stop offset=".43" stop-color="#2547ff" />
+                <stop offset="1" stop-color="#101e90" />
+              </linearGradient>
+              <clipPath id="portrait"><path d="M0 0H320V214H0Z" /></clipPath>
+            </defs>
+            <g clip-path="url(#portrait)">
+              <circle cx="175" cy="115" r="98" fill="#243ef0" />
+              <g fill="none" stroke="#243ef0">
+                <path d="M51 57h14m-7 -7v14M274 170h14m-7 -7v14" />
+                <circle cx="175" cy="115" r="106" stroke-dasharray="1 6" />
+              </g>
+              <path d="M132 135L126 184L91 214H266L205 174L199 110Z" fill="url(#visor)" />
+              <path d="M156 144L149 183L194 197L181 148" fill="#7486b0" />
+              <path d="M194 141L209 177L177 165Z" fill="url(#ceramic)" />
+              <path
+                d="M126 172Q145 193 215 171L249 191L250 222H67L86 194Z"
+                fill="url(#ceramic)"
+                stroke="#7e91b3"
+              />
+              <path d="M110 182Q135 206 207 188L195 196Q129 212 103 188Z" fill="#14214c" />
+              <path d="M181 216Q201 175 239 180Q274 181 297 217" fill="url(#ceramic)" stroke="#667ba4" />
+              <path d="M200 214Q223 183 258 193" stroke="white" stroke-width="3" fill="none" />
+              <g transform="rotate(-6 155 100)">
+                <path
+                  d="M79 83Q84 28 153 23Q229 18 244 75L237 119L199 145L117 161L90 130Z"
+                  fill="url(#ceramic)"
+                  stroke="#546894"
+                />
+                <path d="M92 58Q136 11 203 39" fill="none" stroke="white" stroke-width="3" />
+                <path d="M193 33L175 55L177 76M230 56L205 57" stroke="#7889ac" fill="none" />
+                <path
+                  d="M78 71Q101 62 173 71Q201 76 190 106L166 132L97 132Q70 126 68 105Q65 83 78 71"
+                  fill="url(#visor)"
+                  stroke="#677ba6"
+                  stroke-width="2"
+                />
+                <path d="M76 80Q109 68 162 80" fill="none" stroke="#a6bdff" stroke-opacity=".6" />
+                <path d="M82 99H151" stroke="#214eff" stroke-width="10" stroke-linecap="round" />
+                <path d="M82 99H151" stroke="#86efff" stroke-width="4" stroke-linecap="round" />
+                <path d="M86 99H112" stroke="white" stroke-width="2" />
+                <path
+                  d="M88 126L139 130L177 107L196 130L154 158L116 162L100 154Z"
+                  fill="url(#ceramic)"
+                  stroke="#667aa3"
+                />
+                <path d="M105 139L129 141M109 145L126 146" stroke="#283762" stroke-width="2" />
+                <path d="M161 147L188 129" stroke="#213fed" stroke-width="4" />
+                <circle cx="207" cy="97" r="38" fill="#162148" />
+                <circle cx="210" cy="96" r="34" fill="url(#ceramic)" />
+                <circle cx="210" cy="96" r="27" fill="url(#cobalt)" />
+                <circle cx="210" cy="96" r="20" fill="none" stroke="#8eacff" />
+                <text x="210" y="100" font-size="11" font-weight="600" text-anchor="middle" fill="white">
+                  LS
+                </text>
+              </g>
+            </g>
+          </svg>
+        </header>
+        <ol class="highlights">
+          <li><span class="number" aria-hidden="true">01</span><strong>北京 AI 创业经历</strong></li>
+          <li><span class="number" aria-hidden="true">02</span><strong>央企项目交付</strong></li>
+          <li>
+            <span class="number" aria-hidden="true">03</span><strong>Agent 开发 · 数学建模与机器学习</strong>
+          </li>
+        </ol>
+        <address>
+          男 · 2005 年生 <a href="tel:18554032976">185 5403 2976</a>
+          <a href="mailto:liusen96096@gmail.com">liusen96096@gmail.com</a>
+          <span>烟台大学　数学与应用数学 · 本科</span>
+        </address>
+        <section>
+          <h2>个人简介</h2>
+          <div>
+            <p>
+              专注于 Agent 和文档处理应用的全栈开发。在北京创业团队主导 OCR
+              微调与评测数据集建设，开发标注工具。在校参与多视图聚类算法设计与对比实验。在氪金兽独立开发氪金小助理与工作台，帮助测试人员排查线上问题。
+            </p>
+          </div>
+        </section>
+        <section>
+          <h2>工作经历</h2>
+          <div>
+            <div>
+              <div class="copy">
+                <h3>北京智通明识科技有限公司 / KomoAI LLC <span>（同一团队 · 创业）</span></h3>
+                <span>AI 应用工程师</span>
+              </div>
+              <time>2025/08 – 至今</time>
+            </div>
+            <div>
+              <div class="copy">
+                <h3>氪金兽（聊城）网络科技有限公司</h3>
+                <span>AI 全栈工程师</span>
+              </div>
+              <time>2026/10 – 2027/07</time>
+            </div>
+            <div>
+              <div class="copy">
+                <h3>好护在家（北京）科技有限公司 <span>（兼职）</span></h3>
+                <span>小程序缺陷修复</span>
+              </div>
+              <time>2026/02 – 2026/03</time>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2>专业技能</h2>
+          <div>
+            <div><strong>AI 应用</strong><span>RAG / Agent / Harness / Skill / MCP</span></div>
+            <div><strong>模型与数据</strong><span>OCR · 模型微调 · 机器学习 / 深度学习 · 数学建模</span></div>
+            <div>
+              <strong>全栈开发</strong
+              ><span>TypeScript / React / Vite / Next.js · Python / Java / FastAPI</span>
+            </div>
+            <div>
+              <strong>数据与接口</strong
+              ><span>PostgreSQL / MySQL / SQLite · RESTful API / OpenAPI / OAuth</span>
+            </div>
+            <div><strong>工程部署</strong><span>Git / Docker / Linux / macOS · HTTPS / SSL</span></div>
+            <div>
+              <strong>AI 编程工具</strong><span>Claude Code / Codex / Grok CLI / DeepSeek Harness</span>
+            </div>
+          </div>
+        </section>
+        <div class="award">
+          <em>×2</em><span>全国大学生数学建模竞赛<br />省级奖项</span><em>×1</em
+          ><span>美国大学生数学建模竞赛<br />H 奖</span>
+        </div>
+        <footer>LIU SEN <b>个人简历</b></footer>
+      </div>
+      <div class="sheet">
+        <aside><b>LS ✳</b> AI 应用工程师 <span>02 / 02</span></aside>
+        <h4>项目<span>经历</span></h4>
+        <article>
+          <svg
+            viewBox="0 0 100 100"
+            aria-hidden="true"
+            style="background: #e7eaff"
+            stroke="var(--blue)"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <path fill="white" d="M26 16H62L75 29V84H26Z" />
+            <path d="M62 16V29H75M34 34H52M34 66H66M34 73H55" />
+            <path fill="#d6dcff" d="M19 40H81V60H19Z" />
+            <text x="31" y="56">OCR</text>
+            <path d="M12 50H19M81 50H88" />
+          </svg>
+          <div class="copy">
+            <h3><small>01　</small>Zpdf / KolmoPDF · AI 文档解析与处理平台</h3>
+            <p>
+              平台通过 OCR 提取扫描件和复杂 PDF
+              中的文字与版面信息，支持保留排版的翻译和格式转换，已在国内外上线运营。
+            </p>
+            <p>
+              <b>我的工作　</b>负责 Web 端全栈开发与部署，开发 OCR
+              程序。主导微调与评测数据集的构建，统筹标注进度，并为标注人员开发网页工具，提高标注效率。
+            </p>
+            <p>
+              <a href="https://zhiyipdf.com">zhiyipdf.com ↗</a
+              ><a href="https://kolmopdf.com">kolmopdf.com ↗</a>
+            </p>
+          </div>
+        </article>
+        <article>
+          <svg
+            viewBox="0 0 100 100"
+            aria-hidden="true"
+            style="background: #e7eaff"
+            stroke="var(--blue)"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <rect x="12" y="20" width="73" height="56" rx="4" fill="white" />
+            <path d="M12 32H85M18 26H22M27 26H31M20 53H29L34 44L41 63L47 51H54" />
+            <circle cx="67" cy="60" r="16" fill="#e7eaff" />
+            <path stroke-width="5" d="M79 72L90 83" />
+            <path d="M67 51V62M67 67v1" />
+          </svg>
+          <div class="copy">
+            <h3><small>02　</small>氪金小助理与工作台 · 线上问题排查与告警跟进</h3>
+            <p>
+              测试人员转交用户反馈后，小助理会查阅相关代码，结合该用户事发时段的线上日志还原操作过程，判断是否存在程序缺陷，并在原因明确时给出解决建议。小助理也支持业务知识检索。
+            </p>
+            <p>
+              <b>我的工作　</b
+              >独立开发小助理和工作台。工作台调用小助理巡检线上日志，触发告警后记录问题、跟踪处理进度，并将告警同步至阿里云云效。
+            </p>
+          </div>
+        </article>
+        <article>
+          <svg
+            viewBox="0 0 100 100"
+            aria-hidden="true"
+            style="background: #e7eaff"
+            stroke="var(--blue)"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <path fill="white" d="M12 16H57V68H12Z" />
+            <text x="19" y="38">文</text>
+            <path d="M20 45H36M20 52H36M20 59H30" />
+            <path fill="white" d="M43 32H88V84H43Z" />
+            <text x="51" y="54">A</text>
+            <path d="M51 61H79M51 68H79M51 75H66M64 16Q77 16 77 26L72 21M77 26L82 21" />
+          </svg>
+          <div class="copy">
+            <h3><small>03　</small>华润集团 · PDF 保留排版翻译服务</h3>
+            <p>
+              为企业内部多语种文档提供翻译服务，在替换译文的同时保留原文的图表位置、分栏和<span
+                style="white-space: nowrap"
+                >段落布局。</span
+              >
+            </p>
+            <p>
+              <b>我的工作　</b
+              >参与服务端功能开发与部署，对接华润指定的技术团队，完成接口联调，协助系统集成与交付。
+            </p>
+          </div>
+        </article>
+        <article>
+          <svg
+            viewBox="0 0 100 100"
+            aria-hidden="true"
+            style="background: #e7eaff"
+            stroke="var(--blue)"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <path fill="white" d="M12 31L37 22L63 31L88 22V72L63 81L37 72L12 81Z" />
+            <path opacity=".4" d="M37 22V72M63 31V81" />
+            <path stroke-dasharray="4 4" d="M24 66Q33 41 46 56T70 48" />
+            <circle cx="24" cy="66" r="4" />
+            <path fill="var(--blue)" d="M70 49Q45 18 70 15Q95 18 70 49" />
+            <circle cx="70" cy="28" r="5" fill="white" />
+          </svg>
+          <div class="copy">
+            <h3><small>04　</small>某政府部门 · 文物知识库与巡检地图</h3>
+            <p>
+              文物管理人员可查询文物档案和政策法规，通过问答检索相关资料，并在地图上查看文物点位、规划巡检路线。
+            </p>
+            <p>
+              <b>我的工作　</b>负责 Web 页面开发与 Agent
+              搭建，接入文物知识库和高德地图，实现点位展示与巡检路线交互。
+            </p>
+          </div>
+        </article>
+        <article>
+          <svg
+            viewBox="0 0 100 100"
+            aria-hidden="true"
+            style="background: #e7eaff"
+            stroke="var(--blue)"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <path fill="white" d="M18 49L56 34L84 52V72L45 87L18 69Z" />
+            <path d="M18 60L45 78L84 63M45 78V87" />
+            <path fill="#cbd3ff" d="M18 34L56 19L84 37L45 52Z" />
+            <path d="M30 34L56 24M37 38L63 28M44 42L70 32" />
+            <path stroke-dasharray="3 4" d="M18 35V50M45 53V71M84 38V54" />
+          </svg>
+          <div class="copy">
+            <h3><small>05　</small>北京香山博物馆 · 古籍与报刊双层 PDF 客户端</h3>
+            <p>
+              将古籍和历史报刊扫描件制成双层 PDF。读者看到的是原始页面，也可以直接检索、选中和复制图中的文字。
+            </p>
+            <p>
+              <b>我的工作　</b>主要负责客户端开发，将已有 OCR
+              能力封装为桌面应用，按识别坐标将文字层与扫描图像对齐，生成并导出双层 PDF。
+            </p>
+          </div>
+        </article>
+        <article>
+          <svg
+            viewBox="0 0 100 100"
+            aria-hidden="true"
+            style="background: #e7eaff"
+            stroke="var(--blue)"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <path d="M16 32l22 -10 6 24Z" />
+            <circle cx="16" cy="32" r="5" fill="white" />
+            <circle cx="38" cy="22" r="5" fill="white" />
+            <circle cx="44" cy="46" r="5" fill="white" />
+            <path d="M53 63l22 -10 6 24Z" />
+            <circle cx="53" cy="63" r="5" fill="var(--blue)" />
+            <circle cx="75" cy="53" r="5" fill="var(--blue)" />
+            <circle cx="81" cy="77" r="5" fill="var(--blue)" />
+            <path d="M44 46L53 63M38 22L75 53" stroke-dasharray="4 4" />
+          </svg>
+          <div class="copy">
+            <h3><small>06　</small>校内在研 · 基于图关系动态表征的多视图聚类算法</h3>
+            <p>
+              多视图聚类中，初始数据的噪声可能使样本之间形成错误关联。研究如何在训练过程中随样本表示的变化动态更新图结构，降低初始噪声对聚类结果的影响。
+            </p>
+            <p>
+              <b>我的工作　</b>参与算法设计与对比实验，指导团队成员掌握机器学习基础，并学会用 AI 工具<span
+                style="white-space: nowrap"
+                >辅助开发。</span
+              >
+            </p>
+          </div>
+        </article>
+        <footer>LIU SEN <b>项目与研究</b></footer>
+      </div>
+    </main>
+    <script src="assets/js/download.js"></script>
+  </body>
 </html>

@@ -1,0 +1,490 @@
+@font-face {
+  font-family: Signature;
+  src: url("../fonts/name.ttf") format("truetype");
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+:root {
+  --blue: #233df0;
+  --line: #c9cbd1;
+  --sans: "Avenir Next", "Helvetica Neue", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --display: 42px;
+  --title: 17px;
+  --body: 14px;
+  --detail: 13px;
+  --caption: 12px;
+  --medium: 500;
+  --heading: 600;
+  --muted: #515565;
+  --leading: 1.65;
+}
+body {
+  background: #dedfe3;
+  color: #14151b;
+  font: 400 var(--body)/var(--leading) var(--sans);
+  font-kerning: normal;
+  font-synthesis: none;
+}
+main,
+nav {
+  width: min(100%, 810px);
+  margin: auto;
+}
+nav,
+aside,
+footer,
+h2,
+header,
+article,
+section,
+address,
+div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav {
+  padding: 18px 0;
+}
+nav a {
+  background: var(--blue);
+  color: white;
+  border: 0;
+  padding: 11px 20px;
+  font: inherit;
+  cursor: pointer;
+}
+nav a:hover {
+  background: black;
+  text-decoration: none;
+}
+nav a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+.sheet {
+  background: #fbfaf6;
+  margin-bottom: 28px;
+  padding: 32px 44px;
+  min-height: 1120px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 16px;
+}
+aside,
+footer,
+small,
+nav {
+  font: var(--heading) var(--caption)/1.4 var(--sans);
+  letter-spacing: 0.07em;
+  font-variant-numeric: tabular-nums;
+}
+aside {
+  border-bottom: 2px solid;
+  padding-bottom: 10px;
+}
+footer {
+  border-top: 1px solid;
+  padding-top: 10px;
+}
+b,
+small,
+a,
+em {
+  color: var(--blue);
+}
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+address {
+  font-style: normal;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  border-block: 1px solid;
+  padding: 11px 0;
+  font-size: var(--detail);
+}
+h2 {
+  font-size: var(--title);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+p {
+  color: #30323b;
+  text-wrap: wrap;
+  text-align: justify;
+  text-align-last: left;
+}
+section {
+  align-items: start;
+  gap: 18px;
+}
+section h2 {
+  width: 100px;
+  letter-spacing: 0.04em;
+  flex: none;
+  display: block;
+}
+article svg text {
+  font: var(--heading) var(--title) var(--sans);
+  fill: var(--blue);
+  stroke: none;
+}
+section > div {
+  display: block;
+  flex: 1;
+}
+section > div > div {
+  border-top: 1px solid var(--line);
+  padding: 5px 0;
+}
+div > div:first-child {
+  border: 0;
+}
+section span,
+.award span {
+  font-size: var(--detail);
+}
+address,
+time,
+.award em {
+  font-variant-numeric: tabular-nums;
+}
+h2,
+h3,
+strong,
+b,
+article a {
+  font-weight: var(--heading);
+}
+h3 {
+  font-size: 15px;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+h3 span {
+  font-weight: 400;
+  color: var(--muted);
+}
+article small {
+  font-size: 15px;
+  letter-spacing: 0.025em;
+}
+time {
+  white-space: nowrap;
+  font-size: var(--detail);
+  font-weight: var(--medium);
+  color: var(--muted);
+}
+.copy {
+  display: block;
+}
+.award {
+  background: var(--blue);
+  color: white;
+  padding: 15px 20px;
+  gap: 14px;
+}
+.award em {
+  color: white;
+  font: var(--heading) 30px/1 var(--sans);
+  letter-spacing: -0.03em;
+}
+.award span {
+  flex: 1;
+}
+h4 {
+  font: var(--medium) var(--display)/1.12 var(--sans);
+  letter-spacing: -0.035em;
+}
+h4 span {
+  font: inherit;
+  color: var(--blue);
+}
+article {
+  gap: 20px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  align-items: start;
+}
+h4 + article {
+  border-color: currentColor;
+}
+article svg {
+  width: 104px;
+  flex: none;
+}
+article .copy {
+  flex: 1;
+}
+article h3 {
+  font-size: var(--title);
+  margin-bottom: 6px;
+}
+article p {
+  font-size: var(--body);
+  line-height: var(--leading);
+  margin-top: 4px;
+}
+article p:has(a) {
+  text-align: left;
+}
+article a {
+  margin-right: 16px;
+  font-size: var(--detail);
+}
+@page {
+  size: A4;
+  margin: 0;
+}
+@media print {
+  body {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+    background: white;
+  }
+  nav {
+    display: none;
+  }
+  .sheet {
+    margin: 0;
+    min-height: 0;
+    padding: 12px 22px;
+    gap: 12px;
+  }
+  .sheet + .sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+  @supports (-webkit-app-region: drag) {
+    .sheet {
+      min-height: 295mm;
+      padding: 28px 38px;
+      gap: 10px;
+    }
+  }
+  @supports not (-webkit-app-region: drag) {
+    header .robot {
+      width: 32%;
+    }
+    header h1 {
+      font-size: 62px;
+    }
+    ol.highlights {
+      padding-top: 9px;
+      gap: 12px;
+    }
+    ol.highlights strong {
+      font-size: 14px;
+    }
+    article {
+      padding-top: 9px;
+      gap: 14px;
+    }
+    article svg {
+      width: 92px;
+    }
+    article p {
+      line-height: 1.45;
+    }
+    section > div > div {
+      padding: 3px 0;
+    }
+    .award {
+      padding: 9px 16px;
+    }
+  }
+}
+@media screen and (max-width: 810px) {
+  nav {
+    padding: 12px;
+  }
+  .sheet {
+    padding: 24px;
+    min-height: 0;
+    gap: 24px;
+  }
+}
+@media screen and (max-width: 650px) {
+  .sheet {
+    padding: 18px;
+  }
+  section,
+  div > div,
+  .award {
+    display: block;
+  }
+  section h2 {
+    width: auto;
+    display: flex;
+  }
+  h4 {
+    font-size: 35px;
+  }
+  .award em {
+    font-size: 25px;
+    margin-right: 10px;
+  }
+  .award span {
+    display: inline-block;
+    width: 78%;
+  }
+  article {
+    display: block;
+  }
+  article svg {
+    float: left;
+    width: 75px;
+    margin: 0 14px 6px 0;
+  }
+  aside,
+  footer,
+  nav {
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+  article h3 {
+    font-size: 16px;
+    text-wrap: pretty;
+  }
+  address {
+    justify-content: flex-start;
+    column-gap: 18px;
+  }
+  .award {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+  }
+  .award span {
+    width: auto;
+  }
+}
+header {
+  gap: 12px;
+}
+h1 {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  align-items: center;
+  column-gap: 22px;
+  font: 400 74px/1.15 var(--sans);
+  letter-spacing: 0.01em;
+}
+h1 .signature {
+  font-family: Signature, "Ma Shan Zheng", "Kaiti SC", var(--sans);
+  font-size: 1.08em;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+h1 .latin {
+  color: var(--blue);
+  white-space: nowrap;
+  font: var(--medium) 29px/1.2 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding-top: 0.3em;
+}
+h1 strong {
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font: var(--medium) 18px/1.4 var(--sans);
+  letter-spacing: 0.14em;
+  margin-top: 12px;
+  white-space: nowrap;
+}
+h1 strong::before,
+h1 strong::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #a6afca;
+}
+.robot {
+  width: 36%;
+  display: block;
+}
+.highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.48fr;
+  list-style: none;
+  padding: 16px 0 0;
+  border-top: 1px solid;
+  gap: 18px;
+}
+.highlights li + li {
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+}
+.highlights .number {
+  display: block;
+  color: var(--blue);
+  font: var(--medium) 20px/1.15 var(--sans);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 6px;
+}
+.highlights strong {
+  font-size: 16px;
+}
+@media screen and (max-width: 720px) {
+  h1 {
+    font-size: 50px;
+    column-gap: 14px;
+  }
+  h1 .latin {
+    font-size: 22px;
+  }
+  h1 strong {
+    font-size: 15px;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .highlights {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .highlights li,
+  .highlights li + li {
+    position: relative;
+    padding-left: 40px;
+    border: 0;
+  }
+  .highlights .number {
+    position: absolute;
+    left: 0;
+  }
+}
+@media screen and (max-width: 520px) {
+  h1 {
+    grid-template-columns: 1fr;
+    font-size: 44px;
+    justify-items: center;
+    min-width: 42%;
+  }
+  h1 .latin {
+    font-size: 16px;
+    letter-spacing: 0.16em;
+  }
+  h1 strong {
+    width: 100%;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    gap: 5px;
+    margin-top: 9px;
+  }
+  .robot {
+    width: 54%;
+  }
+}

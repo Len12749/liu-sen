@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+*.pdf.*.tmp
+
+# Local macOS tools and Finder shortcut
+/scripts/
+/简历.html
